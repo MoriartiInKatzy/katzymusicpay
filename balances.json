@@ -8,13 +8,15 @@
   "artists": {
     "6510148512": {
       "nickname": "KATZY",
-      "status": "Резидент KATZY MUSIC",
-      "streams": 482900,
-      "income": 64500,
+      "verified": true,
+      "tier_badge": "Резидент Младшего Состава",
+      "docs_verified": true,
+      "docs_text": "Документы Проверены",
+      "team_name": "Katzy Music | Team",
+      "manager_name": "Никита Антонович",
+      "manager_role": "Генеральный Директор KATZY MUSIC",
       "fines_status": "Нет",
-      "fines_note": "Начислений и штрафов нет",
-      "next_payout_amount": 18200,
-      "next_payout_date": "25.12.2026"
+      "contracts_status": "Отсутствуют"
     }
   },
   "balances": {
