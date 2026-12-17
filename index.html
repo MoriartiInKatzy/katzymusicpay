@@ -234,88 +234,141 @@
         /* Кабинет артиста */
         .artist-hero-card {
             width: 100%;
-            background: linear-gradient(145deg, #1a2436 0%, #0e1420 100%);
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             border: 1px solid rgba(255, 255, 255, 0.14);
             border-radius: 20px;
-            padding: 20px;
+            padding: 18px;
             margin-bottom: 14px;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
         }
 
-        .artist-badge-row {
+        .artist-top-bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 8px;
-            margin-bottom: 10px;
         }
 
-        .artist-pill {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            padding: 4px 10px;
-            border-radius: 999px;
+        .glass-tier-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 12px;
+            border-radius: 10px;
             background: rgba(255, 255, 255, 0.08);
-            border: 1px solid var(--border-color);
-            color: #ffffff;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            font-size: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.92);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
         }
 
         .artist-id-label {
             font-size: 12px;
             color: var(--hint-color);
             font-family: monospace;
+            white-space: nowrap;
         }
 
-        .artist-nickname {
-            font-size: 26px;
+        .artist-nick-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 2px 0;
+        }
+
+        .artist-nickname-big {
+            font-size: 32px;
             font-weight: 800;
-            letter-spacing: 0.3px;
-            margin-bottom: 4px;
+            letter-spacing: 0.4px;
+            line-height: 1.1;
+            color: #ffffff;
         }
 
-        .artist-substatus {
+        .artist-verify-icon {
+            width: 22px;
+            height: 22px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .glass-docs-box {
+            display: inline-flex;
+            align-items: center;
+            align-self: flex-start;
+            gap: 8px;
+            padding: 8px 14px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
             font-size: 13px;
-            color: var(--hint-color);
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
         }
 
-        .artist-stats-grid {
+        .artist-info-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 12px;
-            margin-bottom: 14px;
+            margin-bottom: 18px;
         }
 
-        .stat-box {
+        .artist-info-tile {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
             border-radius: 16px;
-            padding: 14px;
+            padding: 16px 12px;
+            min-height: 112px;
             display: flex;
             flex-direction: column;
-            gap: 6px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 8px;
         }
 
-        .stat-box.full-width {
-            grid-column: 1 / -1;
-        }
-
-        .stat-label {
-            font-size: 12px;
+        .tile-heading {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
             color: var(--hint-color);
         }
 
-        .stat-value {
-            font-size: 20px;
+        .tile-value-center {
+            font-size: 16px;
+            font-weight: 700;
+            color: #ffffff;
+            line-height: 1.3;
+        }
+
+        .manager-gradient-name {
+            font-size: 16px;
             font-weight: 800;
-            letter-spacing: -0.3px;
+            line-height: 1.25;
+            background: linear-gradient(90deg, #60a5fa 0%, #c084fc 50%, #f472b6 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
         }
 
-        .stat-sub {
-            font-size: 12px;
-            color: var(--hint-color);
-            line-height: 1.35;
+        .manager-gradient-role {
+            font-size: 11px;
+            font-weight: 700;
+            line-height: 1.3;
+            background: linear-gradient(90deg, #93c5fd 0%, #d8b4fe 55%, #f9a8d4 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
         }
 
         .status-tag-ok {
@@ -798,43 +851,50 @@
             <img class="header-logo" src="artist_logo.png" alt="KATZY MUSIC" onerror="this.outerHTML='<span class=\'header-fallback-title\'>KATZY MUSIC • АРТИСТ</span>'">
         </header>
 
+        <!-- Стеклянная карточка профиля артиста -->
         <div class="artist-hero-card">
-            <div class="artist-badge-row">
-                <span class="artist-pill">KATZY MUSIC ARTIST</span>
+            <div class="artist-top-bar">
+                <div class="glass-tier-pill" id="artist-tier-badge">Резидент Младшего Состава</div>
                 <span class="artist-id-label" id="artist-tg-id">ID: ...</span>
             </div>
-            <div class="artist-nickname" id="artist-nickname">Никнейм</div>
-            <div class="artist-substatus" id="artist-status">Артист лейбла</div>
+
+            <div class="artist-nick-row">
+                <span class="artist-nickname-big" id="artist-nickname">KATZY</span>
+                <span id="artist-verify-wrap"></span>
+            </div>
+
+            <div class="glass-docs-box" id="artist-docs-box">
+                <span id="artist-docs-icon-wrap"></span>
+                <span id="artist-docs-text">Документы Проверены</span>
+            </div>
         </div>
 
-        <div class="artist-stats-grid">
-            <div class="stat-box">
-                <span class="stat-label">Прослушивания</span>
-                <span class="stat-value" id="artist-streams">0</span>
-                <span class="stat-sub">Все площадки</span>
+        <!-- Сетка 2x2 -->
+        <div class="artist-info-grid">
+            <div class="artist-info-tile">
+                <span class="tile-heading">КОМАНДА АРТИСТА:</span>
+                <span class="tile-value-center" id="artist-team-name">Katzy Music | Team</span>
             </div>
 
-            <div class="stat-box">
-                <span class="stat-label">Доход</span>
-                <span class="stat-value" id="artist-income">0 ₽</span>
-                <span class="stat-sub">Начислено артисту</span>
+            <div class="artist-info-tile">
+                <span class="tile-heading">ВАШ МЕНЕДЖЕР:</span>
+                <span class="manager-gradient-name" id="artist-manager-name">Никита Антонович</span>
+                <span class="manager-gradient-role" id="artist-manager-role">Генеральный Директор KATZY MUSIC</span>
             </div>
 
-            <div class="stat-box">
-                <span class="stat-label">Начисления / Штрафы</span>
-                <span class="stat-value" id="artist-fines-status">Нет</span>
-                <span class="stat-sub" id="artist-fines-note">Штрафов нет</span>
+            <div class="artist-info-tile">
+                <span class="tile-heading">НАЧИСЛЕНИЯ / ШТРАФЫ</span>
+                <span class="tile-value-center status-tag-ok" id="artist-fines-status">Нет</span>
             </div>
 
-            <div class="stat-box">
-                <span class="stat-label">Ближайшая выплата</span>
-                <span class="stat-value" id="artist-payout-amount">0 ₽</span>
-                <span class="stat-sub" id="artist-payout-date">Дата: —</span>
+            <div class="artist-info-tile">
+                <span class="tile-heading">КОНТРАКТЫ:</span>
+                <span class="tile-value-center" id="artist-contracts-status">Отсутствуют</span>
             </div>
         </div>
 
         <div class="buttons-group">
-            <button class="action-btn" onclick="requestArtistPayout()">Запросить выплату</button>
+            <button class="action-btn" onclick="callArtistManager()">Вызвать менеджера</button>
         </div>
     </div>
 
@@ -929,6 +989,12 @@
         let appData = { settings: {}, admins: [], artists: {}, balances: {}, team: {} };
         let cart = [];
 
+        const FALLBACK_CHECK_SVG = `<svg viewBox="0 0 24 24" fill="#1d9bf0" style="width:100%;height:100%;display:block;"><path d="M22.5 12l-2.17-2.48.3-3.28-3.22-.74-1.69-2.85L12 3.84 8.78 2.45 7.09 5.3l-3.22.74.3 3.28L1.5 12l2.17 2.48-.3 3.28 3.22.74 1.69 2.85L12 20.16l3.22 1.39 1.69-2.85 3.22-.74-.3-3.28L22.5 12zm-12.1 3.7l-3.2-3.2 1.4-1.4 1.8 1.8 4.6-4.6 1.4 1.4-6 6z"/></svg>`;
+
+        function renderCheckBadgeHtml(sizePx) {
+            return `<span style="display:inline-flex;width:${sizePx}px;height:${sizePx}px;flex-shrink:0;align-items:center;justify-content:center;"><img src="badge.png" alt="✔" style="width:100%;height:100%;object-fit:contain;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span style="display:none;width:100%;height:100%;">${FALLBACK_CHECK_SVG}</span></span>`;
+        }
+
         function isArtistUser(userId) {
             const idStr = String(userId);
             return Boolean(appData.artists && appData.artists[idStr]) || ALLOWED_ARTIST_IDS.includes(idStr);
@@ -990,40 +1056,46 @@
 
         function renderArtistCabinet(userId) {
             const artist = appData.artists[userId] || {
-                nickname: telegramUser && telegramUser.first_name ? telegramUser.first_name : 'Артист',
-                status: 'Артист KATZY MUSIC',
-                streams: 0,
-                income: 0,
+                nickname: telegramUser && telegramUser.first_name ? telegramUser.first_name : 'KATZY',
+                verified: true,
+                tier_badge: 'Резидент Младшего Состава',
+                docs_verified: true,
+                docs_text: 'Документы Проверены',
+                team_name: 'Katzy Music | Team',
+                manager_name: 'Никита Антонович',
+                manager_role: 'Генеральный Директор KATZY MUSIC',
                 fines_status: 'Нет',
-                fines_note: 'Штрафов и удержаний нет',
-                next_payout_amount: 0,
-                next_payout_date: '—'
+                contracts_status: 'Отсутствуют'
             };
 
+            document.getElementById('artist-tier-badge').innerText = artist.tier_badge || 'Резидент Младшего Состава';
             document.getElementById('artist-tg-id').innerText = `ID: ${userId}`;
-            document.getElementById('artist-nickname').innerText = artist.nickname || 'Артист';
-            document.getElementById('artist-status').innerText = artist.status || 'Артист KATZY MUSIC';
+            document.getElementById('artist-nickname').innerText = artist.nickname || 'KATZY';
 
-            document.getElementById('artist-streams').innerText = Number(artist.streams || 0).toLocaleString('ru-RU');
-            document.getElementById('artist-income').innerText = Number(artist.income || 0).toLocaleString('ru-RU') + ' ₽';
+            const isVerified = artist.verified !== false;
+            document.getElementById('artist-verify-wrap').innerHTML = isVerified ? renderCheckBadgeHtml(22) : '';
+
+            const docsVerified = artist.docs_verified !== false;
+            document.getElementById('artist-docs-icon-wrap').innerHTML = docsVerified ? renderCheckBadgeHtml(16) : '';
+            document.getElementById('artist-docs-text').innerText = artist.docs_text || 'Документы Проверены';
+
+            document.getElementById('artist-team-name').innerText = artist.team_name || 'Katzy Music | Team';
+            document.getElementById('artist-manager-name').innerText = artist.manager_name || 'Никита Антонович';
+            document.getElementById('artist-manager-role').innerText = artist.manager_role || 'Генеральный Директор KATZY MUSIC';
 
             const finesEl = document.getElementById('artist-fines-status');
-            const finesNoteEl = document.getElementById('artist-fines-note');
             const rawFines = String(artist.fines_status || 'Нет').trim();
             const hasFines = ['есть', 'да', 'true', '1'].includes(rawFines.toLowerCase());
-
             finesEl.innerText = hasFines ? 'Есть' : 'Нет';
-            finesEl.className = 'stat-value ' + (hasFines ? 'status-tag-alert' : 'status-tag-ok');
-            finesNoteEl.innerText = artist.fines_note || (hasFines ? 'Есть начисления / штрафы' : 'Начислений и штрафов нет');
+            finesEl.className = 'tile-value-center ' + (hasFines ? 'status-tag-alert' : 'status-tag-ok');
 
-            document.getElementById('artist-payout-amount').innerText = Number(artist.next_payout_amount || 0).toLocaleString('ru-RU') + ' ₽';
-            document.getElementById('artist-payout-date').innerText = `Дата: ${artist.next_payout_date || '—'}`;
+            document.getElementById('artist-contracts-status').innerText = artist.contracts_status || 'Отсутствуют';
         }
 
-        function requestArtistPayout() {
+        function callArtistManager() {
             const artist = appData.artists[currentUserId] || {};
-            const nick = artist.nickname || 'Артист';
-            const text = encodeURIComponent(`Привет! Я артист ${nick} (ID: ${currentUserId}). Хочу уточнить по ближайшей выплате в KATZY MUSIC.`);
+            const nick = artist.nickname || (telegramUser && telegramUser.first_name) || 'Артист';
+            const text = encodeURIComponent(`Привет! Пишет артист ${nick} (ID: ${currentUserId}). Нужна помощь менеджера в KATZY MUSIC.`);
             tg.openTelegramLink(`https://t.me/katzy_music?text=${text}`);
         }
 
