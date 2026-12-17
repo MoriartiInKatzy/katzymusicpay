@@ -6,8 +6,8 @@
     "6510148512"
   ],
   "artists": {
-    "6510148512": {
-      "nickname": "KATZY",
+    "8910009301": {
+      "nickname": "ZEROY",
       "verified": true,
       "tier_badge": "Резидент Младшего Состава",
       "docs_verified": true,
@@ -15,13 +15,36 @@
       "team_name": "Katzy Music | Team",
       "manager_name": "Никита Антонович",
       "manager_role": "Генеральный Директор KATZY MUSIC",
-      "fines_status": "Нет",
+      "contracts_status": "Отсутствуют"
+    },
+    "1443013111": {
+      "nickname": "KARRY",
+      "verified": true,
+      "tier_badge": "Резидент Младшего Состава",
+      "docs_verified": true,
+      "docs_text": "Документы Проверены",
+      "team_name": "Katzy Music | Team",
+      "manager_name": "Никита Антонович",
+      "manager_role": "Генеральный Директор KATZY MUSIC",
+      "contracts_status": "Отсутствуют"
+    },
+    "7249658063": {
+      "nickname": "MEELO",
+      "verified": true,
+      "tier_badge": "Резидент Младшего Состава",
+      "docs_verified": true,
+      "docs_text": "Документы Проверены",
+      "team_name": "Katzy Music | Team",
+      "manager_name": "Никита Антонович",
+      "manager_role": "Генеральный Директор KATZY MUSIC",
       "contracts_status": "Отсутствуют"
     }
   },
   "balances": {
     "6510148512": 4261,
+    "8910009301": 0,
     "1443013111": -11215.77,
+    "7249658063": 0,
     "7929397053": 42371,
     "8974335043": -17261.18
   },
@@ -86,17 +109,4 @@
       "status": "Маркетолог KATZY MUSIC",
       "verified": false,
       "role": "Маркетолог",
-      "avatar": "Omskiyava.jpg",
-      "badges": ["📈 Отделение маркетинга и продвижения"]
-    },
-    "vika_team": {
-      "name": "Виктория Космодемьянская",
-      "username": "@vika_manager",
-      "status": "Менеджер KATZY MUSIC",
-      "verified": false,
-      "role": "Менеджер Артистов",
-      "avatar": "Vikaava.jpg",
-      "badges": ["👤 Менеджер Артистов"]
-    }
-  }
-}
+      "avatar": "O
