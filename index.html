@@ -41,9 +41,7 @@
             animation: fadeIn 0.25s ease-out;
         }
 
-        .screen.active {
-            display: flex;
-        }
+        .screen.active { display: flex; }
 
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(6px); }
@@ -83,7 +81,6 @@
             margin-bottom: 12px;
         }
 
-        /* Кошелек */
         .profile-container {
             display: flex;
             flex-direction: column;
@@ -102,11 +99,7 @@
             background-color: #1a2230;
         }
 
-        .avatar-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+        .avatar-img { width: 100%; height: 100%; object-fit: cover; }
 
         .user-name-row {
             display: flex;
@@ -115,24 +108,9 @@
             margin-bottom: 2px;
         }
 
-        .user-name {
-            font-size: 22px;
-            font-weight: 700;
-            letter-spacing: 0.3px;
-            text-align: center;
-        }
-
-        .custom-verified-badge {
-            width: 16px;
-            height: 16px;
-            object-fit: contain;
-        }
-
-        .user-tag {
-            font-size: 14px;
-            color: var(--hint-color);
-            margin-bottom: 6px;
-        }
+        .user-name { font-size: 22px; font-weight: 700; text-align: center; }
+        .custom-verified-badge { width: 16px; height: 16px; object-fit: contain; }
+        .user-tag { font-size: 14px; color: var(--hint-color); margin-bottom: 6px; }
 
         .user-status {
             font-size: 13px;
@@ -152,19 +130,20 @@
             border-radius: 20px;
             padding: 18px 20px;
             margin-bottom: 24px;
-            position: relative;
-            overflow: hidden;
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.15);
             display: flex;
             flex-direction: column;
             gap: 18px;
         }
 
-        .card-top-row {
+        .card-top-row, .card-bottom-row {
             display: flex;
             justify-content: space-between;
-            align-items: center;
+            align-items: flex-end;
+            gap: 12px;
         }
+
+        .card-top-row { align-items: center; }
 
         .card-brand-label {
             font-size: 12px;
@@ -179,30 +158,12 @@
             height: 24px;
             border-radius: 5px;
             background: linear-gradient(135deg, #e2e8f0 0%, #94a3b8 50%, #cbd5e1 100%);
-            position: relative;
             border: 1px solid rgba(255, 255, 255, 0.3);
             opacity: 0.85;
         }
 
-        .card-bottom-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-            gap: 12px;
-        }
-
-        .card-holder-info {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .card-sublabel {
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--hint-color);
-        }
+        .card-holder-info { display: flex; flex-direction: column; gap: 4px; }
+        .card-sublabel { font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--hint-color); }
 
         .account-id {
             font-size: 12px;
@@ -210,15 +171,8 @@
             font-family: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
         }
 
-        .account-balance {
-            font-size: 26px;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            line-height: 1;
-            white-space: nowrap;
-        }
+        .account-balance { font-size: 26px; font-weight: 800; line-height: 1; white-space: nowrap; }
 
-        /* Кабинет артиста */
         .artist-hero-card {
             width: 100%;
             background: rgba(255, 255, 255, 0.05);
@@ -228,18 +182,12 @@
             border-radius: 20px;
             padding: 18px;
             margin-bottom: 14px;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
             display: flex;
             flex-direction: column;
             gap: 12px;
         }
 
-        .artist-top-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-        }
+        .artist-top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 
         .glass-tier-pill {
             display: inline-flex;
@@ -250,29 +198,11 @@
             border: 1px solid rgba(255, 255, 255, 0.16);
             font-size: 12px;
             font-weight: 600;
-            color: rgba(255, 255, 255, 0.92);
         }
 
-        .artist-id-label {
-            font-size: 12px;
-            color: var(--hint-color);
-            font-family: monospace;
-            white-space: nowrap;
-        }
-
-        .artist-nick-row {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .artist-nickname-big {
-            font-size: 32px;
-            font-weight: 800;
-            letter-spacing: 0.4px;
-            line-height: 1.1;
-            color: #ffffff;
-        }
+        .artist-id-label { font-size: 12px; color: var(--hint-color); font-family: monospace; }
+        .artist-nick-row { display: flex; align-items: center; gap: 10px; }
+        .artist-nickname-big { font-size: 32px; font-weight: 800; line-height: 1.1; }
 
         .glass-docs-box {
             display: inline-flex;
@@ -285,7 +215,6 @@
             border: 1px solid rgba(255, 255, 255, 0.14);
             font-size: 13px;
             font-weight: 600;
-            color: rgba(255, 255, 255, 0.9);
         }
 
         .artist-info-grid {
@@ -309,31 +238,13 @@
             gap: 6px;
         }
 
-        .tile-heading {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-            color: var(--hint-color);
-        }
-
-        .tile-value-center {
-            font-size: 16px;
-            font-weight: 700;
-            color: #ffffff;
-            line-height: 1.3;
-        }
-
-        .tile-debt-amount {
-            font-size: 12px;
-            font-weight: 700;
-            color: var(--danger-color);
-        }
+        .tile-heading { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px; color: var(--hint-color); }
+        .tile-value-center { font-size: 16px; font-weight: 700; line-height: 1.3; }
+        .tile-debt-amount { font-size: 12px; font-weight: 700; color: var(--danger-color); }
 
         .manager-gradient-name {
             font-size: 16px;
             font-weight: 800;
-            line-height: 1.25;
             background: linear-gradient(90deg, #60a5fa 0%, #c084fc 50%, #f472b6 100%);
             -webkit-background-clip: text;
             background-clip: text;
@@ -343,7 +254,6 @@
         .manager-gradient-role {
             font-size: 11px;
             font-weight: 700;
-            line-height: 1.3;
             background: linear-gradient(90deg, #93c5fd 0%, #d8b4fe 55%, #f9a8d4 100%);
             -webkit-background-clip: text;
             background-clip: text;
@@ -368,15 +278,9 @@
             padding: 6px 12px;
             border-radius: 12px;
             font-size: 13px;
-            font-weight: 500;
         }
 
-        /* Команда */
-        .team-list {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
+        .team-list { display: flex; flex-direction: column; gap: 12px; }
 
         .team-card {
             background: var(--card-bg);
@@ -389,31 +293,12 @@
             cursor: pointer;
         }
 
-        .team-avatar {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            object-fit: cover;
-            background: #1a2230;
-        }
-
-        .team-info {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-
-        .team-name-row {
-            display: flex;
-            align-items: center;
-            gap: 5px;
-        }
-
+        .team-avatar { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; background: #1a2230; }
+        .team-info { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+        .team-name-row { display: flex; align-items: center; gap: 5px; }
         .team-title { font-size: 16px; font-weight: 600; }
         .team-desc { font-size: 13px; color: var(--hint-color); }
 
-        /* Админка */
         .admin-section {
             background: var(--card-bg);
             border: 1px solid rgba(255, 69, 58, 0.3);
@@ -422,20 +307,8 @@
             margin-bottom: 16px;
         }
 
-        .admin-section-title {
-            font-size: 15px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: #ff453a;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            margin-bottom: 12px;
-        }
-
+        .admin-section-title { font-size: 15px; font-weight: 700; margin-bottom: 12px; color: #ff453a; }
+        .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
         .form-label { font-size: 12px; color: var(--hint-color); }
 
         .form-input, .form-select {
@@ -448,141 +321,36 @@
             outline: none;
         }
 
-        .admin-btn {
+        .admin-btn, .action-btn {
             background: #ffffff;
             color: #000000;
             border: none;
-            padding: 12px;
             border-radius: 12px;
             font-weight: 600;
-            font-size: 14px;
             cursor: pointer;
             width: 100%;
-            margin-top: 4px;
         }
 
-        /* Каталог */
-        .catalog-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 14px;
-            margin-bottom: 20px;
-        }
+        .admin-btn { padding: 12px; font-size: 14px; margin-top: 4px; }
+        .action-btn { padding: 15px; font-size: 16px; border-radius: 16px; text-align: center; }
 
-        .catalog-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .catalog-img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            background: #000000;
-        }
-
-        .catalog-content {
-            padding: 14px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            flex: 1;
-        }
-
+        .catalog-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 20px; }
+        .catalog-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+        .catalog-img { width: 100%; height: 230px; object-fit: cover; background: #000000; }
+        .catalog-content { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
         .catalog-title { font-size: 16px; font-weight: 700; }
         .catalog-desc { font-size: 13px; color: var(--hint-color); line-height: 1.4; }
-
-        .catalog-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: auto;
-            padding-top: 10px;
-        }
-
+        .catalog-footer { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 10px; }
         .catalog-price { font-size: 16px; font-weight: 800; }
+        .add-to-cart-btn { background: #ffffff; color: #000000; border: none; padding: 8px 14px; border-radius: 10px; font-weight: 600; font-size: 13px; cursor: pointer; }
 
-        .add-to-cart-btn {
-            background: #ffffff;
-            color: #000000;
-            border: none;
-            padding: 8px 14px;
-            border-radius: 10px;
-            font-weight: 600;
-            font-size: 13px;
-            cursor: pointer;
-        }
+        .cart-section { background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border-color); border-radius: 16px; padding: 16px; margin-top: 10px; }
+        .cart-title { font-size: 16px; font-weight: 700; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
+        .cart-items { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; max-height: 200px; overflow-y: auto; }
+        .cart-item { display: flex; justify-content: space-between; align-items: center; font-size: 14px; background: rgba(255, 255, 255, 0.03); padding: 8px 12px; border-radius: 10px; }
+        .cart-total { display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; border-top: 1px solid var(--border-color); padding-top: 10px; margin-bottom: 14px; }
 
-        .cart-section {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 16px;
-            margin-top: 10px;
-        }
-
-        .cart-title {
-            font-size: 16px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .cart-items {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            margin-bottom: 14px;
-            max-height: 200px;
-            overflow-y: auto;
-        }
-
-        .cart-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 14px;
-            background: rgba(255, 255, 255, 0.03);
-            padding: 8px 12px;
-            border-radius: 10px;
-        }
-
-        .cart-total {
-            display: flex;
-            justify-content: space-between;
-            font-size: 16px;
-            font-weight: 700;
-            border-top: 1px solid var(--border-color);
-            padding-top: 10px;
-            margin-bottom: 14px;
-        }
-
-        .buttons-group {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            width: 100%;
-            margin-top: auto;
-        }
-
-        .action-btn {
-            width: 100%;
-            background: #ffffff;
-            color: #000000;
-            border: none;
-            padding: 15px;
-            border-radius: 16px;
-            font-weight: 600;
-            font-size: 16px;
-            cursor: pointer;
-            text-align: center;
-        }
+        .buttons-group { display: flex; flex-direction: column; gap: 12px; width: 100%; margin-top: auto; }
 
         .bottom-nav {
             position: fixed;
@@ -599,20 +367,7 @@
             z-index: 100;
         }
 
-        .nav-item {
-            background: transparent;
-            border: none;
-            color: var(--hint-color);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
-            font-size: 11px;
-            font-weight: 500;
-            cursor: pointer;
-            flex: 1;
-        }
-
+        .nav-item { background: transparent; border: none; color: var(--hint-color); display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 500; cursor: pointer; flex: 1; }
         .nav-item.active { color: #ffffff; }
         .nav-icon { font-size: 18px; }
     </style>
@@ -621,22 +376,17 @@
 
     <div id="sync-banner" class="sync-banner"></div>
 
-    <!-- ЭКРАН 1: Кошелек -->
     <div id="screen-wallet" class="screen active">
         <header class="app-header">
             <img class="header-logo" src="wallet_logo.png" alt="Logo" onerror="this.outerHTML='<span class=\'header-fallback-title\'>Katzy Music | Service</span>'">
         </header>
-
         <div class="profile-container">
             <div class="avatar-wrapper">
                 <img class="avatar-img" id="user-avatar" src="https://picsum.photos/200" alt="Avatar">
             </div>
-            <div class="user-name-row">
-                <div class="user-name" id="user-name">Загрузка...</div>
-            </div>
+            <div class="user-name-row"><div class="user-name" id="user-name">Загрузка...</div></div>
             <div class="user-tag" id="user-tag">@username</div>
             <div class="user-status" id="user-status">Пользователь</div>
-
             <div class="payment-card-premium">
                 <div class="card-top-row">
                     <span class="card-brand-label">Katzy Music | Payments</span>
@@ -650,17 +400,14 @@
                     <div class="account-balance" id="balance-container"><span id="user-balance">0</span> ₽</div>
                 </div>
             </div>
-
             <div class="badges-container" id="user-badges" style="display: none;"></div>
         </div>
-
         <div class="buttons-group">
             <button class="action-btn" onclick="requestAction('Пополнить')">Пополнить счет</button>
             <button class="action-btn" onclick="requestAction('Вывести')">Вывести деньги</button>
         </div>
     </div>
 
-    <!-- ЭКРАН 2: Команда -->
     <div id="screen-team" class="screen">
         <header class="app-header">
             <img class="header-logo" src="team_logo.png" alt="Logo" onerror="this.outerHTML='<span class=\'header-fallback-title\'>Katzy Music Team</span>'">
@@ -668,7 +415,6 @@
         <div class="team-list" id="team-container" style="margin-top: 4px;"></div>
     </div>
 
-    <!-- Детальный профиль участника команды -->
     <div id="screen-member-detail" class="screen">
         <header class="app-header">
             <img class="header-logo" src="team_logo.png" alt="Logo" onerror="this.outerHTML='<span class=\'header-fallback-title\'>Katzy Music | Profile</span>'">
@@ -677,12 +423,10 @@
         <div class="profile-container" id="member-detail-content"></div>
     </div>
 
-    <!-- ЭКРАН 3: Каталог -->
     <div id="screen-catalog" class="screen">
         <header class="app-header">
             <img class="header-logo" src="catalog_logo.png" alt="Logo" onerror="this.outerHTML='<span class=\'header-fallback-title\' style=\'display:none;\'></span>'">
         </header>
-
         <div class="catalog-grid">
             <div class="catalog-card">
                 <img class="catalog-img" src="manager.jpg" alt="Менеджер">
@@ -695,7 +439,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="catalog-card">
                 <img class="catalog-img" src="cover.jpg" alt="Обложка">
                 <div class="catalog-content">
@@ -707,7 +450,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="catalog-card">
                 <img class="catalog-img" src="target.jpg" alt="Target">
                 <div class="catalog-content">
@@ -719,7 +461,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="catalog-card">
                 <img class="catalog-img" src="premier.jpg" alt="Premier">
                 <div class="catalog-content">
@@ -731,7 +472,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="catalog-card">
                 <img class="catalog-img" src="smm.jpg" alt="SMM">
                 <div class="catalog-content">
@@ -744,7 +484,6 @@
                 </div>
             </div>
         </div>
-
         <div class="cart-section">
             <div class="cart-title">
                 <span>Корзина заказа</span>
@@ -761,64 +500,53 @@
         </div>
     </div>
 
-    <!-- ЭКРАН 4: Личный кабинет артиста -->
     <div id="screen-artist" class="screen">
         <header class="app-header">
             <img class="header-logo" src="artist_logo.png" alt="KATZY MUSIC" onerror="this.outerHTML='<span class=\'header-fallback-title\'>KATZY MUSIC • АРТИСТ</span>'">
         </header>
-
         <div class="artist-hero-card">
             <div class="artist-top-bar">
                 <div class="glass-tier-pill" id="artist-tier-badge">Резидент Младшего Состава</div>
                 <span class="artist-id-label" id="artist-tg-id">ID: ...</span>
             </div>
-
             <div class="artist-nick-row">
                 <span class="artist-nickname-big" id="artist-nickname">KATZY</span>
                 <span id="artist-verify-wrap"></span>
             </div>
-
             <div class="glass-docs-box">
                 <span id="artist-docs-icon-wrap"></span>
                 <span id="artist-docs-text">Документы Проверены</span>
             </div>
         </div>
-
         <div class="artist-info-grid">
             <div class="artist-info-tile">
                 <span class="tile-heading">КОМАНДА АРТИСТА:</span>
                 <span class="tile-value-center" id="artist-team-name">Katzy Music | Team</span>
             </div>
-
             <div class="artist-info-tile">
                 <span class="tile-heading">ВАШ МЕНЕДЖЕР:</span>
                 <span class="manager-gradient-name" id="artist-manager-name">Никита Антонович</span>
                 <span class="manager-gradient-role" id="artist-manager-role">Генеральный Директор KATZY MUSIC</span>
             </div>
-
             <div class="artist-info-tile">
                 <span class="tile-heading">НАЧИСЛЕНИЯ / ЗАДОЛЖЕННОСТИ:</span>
                 <span class="tile-value-center status-tag-ok" id="artist-fines-status">Нет</span>
                 <span class="tile-debt-amount" id="artist-debt-amount" style="display: none;"></span>
             </div>
-
             <div class="artist-info-tile">
                 <span class="tile-heading">КОНТРАКТЫ:</span>
                 <span class="tile-value-center" id="artist-contracts-status">Отсутствуют</span>
             </div>
         </div>
-
         <div class="buttons-group">
             <button class="action-btn" onclick="callArtistManager()">Вызвать менеджера</button>
         </div>
     </div>
 
-    <!-- ЭКРАН 5: Админ-панель -->
     <div id="screen-admin" class="screen">
         <header class="app-header">
             <span class="header-fallback-title" style="color: #ff453a;">🛡️ Katzy Music | Admin</span>
         </header>
-
         <div class="admin-section">
             <div class="admin-section-title">💳 Управление балансом счета</div>
             <div class="form-group">
@@ -831,71 +559,35 @@
             </div>
             <button class="admin-btn" onclick="adminUpdateBalance()">Применить изменение баланса</button>
         </div>
-
         <div class="admin-section">
             <div class="admin-section-title">⭐ Управление командой</div>
             <div class="form-group">
                 <label class="form-label">Выберите сотрудника</label>
                 <select id="admin-select-member" class="form-select" onchange="adminLoadMemberData()"></select>
             </div>
-            <div class="form-group">
-                <label class="form-label">Имя</label>
-                <input type="text" id="admin-member-name" class="form-input">
-            </div>
-            <div class="form-group">
-                <label class="form-label">Статус</label>
-                <input type="text" id="admin-member-status" class="form-input">
-            </div>
-            <div class="form-group">
-                <label class="form-label">Роль</label>
-                <input type="text" id="admin-member-role" class="form-input">
-            </div>
-            <div class="form-group">
-                <label class="form-label">Имя файла аватара</label>
-                <input type="text" id="admin-member-avatar" class="form-input">
-            </div>
-            <div class="form-group">
-                <label class="form-label">Награды / Достижения (через запятую)</label>
-                <input type="text" id="admin-member-badges" class="form-input">
-            </div>
+            <div class="form-group"><label class="form-label">Имя</label><input type="text" id="admin-member-name" class="form-input"></div>
+            <div class="form-group"><label class="form-label">Статус</label><input type="text" id="admin-member-status" class="form-input"></div>
+            <div class="form-group"><label class="form-label">Роль</label><input type="text" id="admin-member-role" class="form-input"></div>
+            <div class="form-group"><label class="form-label">Имя файла аватара</label><input type="text" id="admin-member-avatar" class="form-input"></div>
+            <div class="form-group"><label class="form-label">Награды / Достижения (через запятую)</label><input type="text" id="admin-member-badges" class="form-input"></div>
             <button class="admin-btn" onclick="adminSaveMember()">Сохранить изменения сотрудника</button>
         </div>
     </div>
 
-    <!-- Навигация -->
     <nav class="bottom-nav">
-        <button class="nav-item active" id="nav-wallet" onclick="switchScreen('wallet')">
-            <span class="nav-icon">💳</span>
-            <span>Кошелек</span>
-        </button>
-        <button class="nav-item" id="nav-team" onclick="switchScreen('team')">
-            <span class="nav-icon">⭐</span>
-            <span>Команда</span>
-        </button>
-        <button class="nav-item" id="nav-catalog" onclick="switchScreen('catalog')">
-            <span class="nav-icon">📦</span>
-            <span>Каталог</span>
-        </button>
-        <button class="nav-item" id="nav-artist" onclick="switchScreen('artist')" style="display: none;">
-            <span class="nav-icon">🎤</span>
-            <span>Артист</span>
-        </button>
-        <button class="nav-item" id="nav-admin" onclick="switchScreen('admin')" style="display: none;">
-            <span class="nav-icon">🛡️</span>
-            <span>Админ</span>
-        </button>
+        <button class="nav-item active" id="nav-wallet" onclick="switchScreen('wallet')"><span class="nav-icon">💳</span><span>Кошелек</span></button>
+        <button class="nav-item" id="nav-team" onclick="switchScreen('team')"><span class="nav-icon">⭐</span><span>Команда</span></button>
+        <button class="nav-item" id="nav-catalog" onclick="switchScreen('catalog')"><span class="nav-icon">📦</span><span>Каталог</span></button>
+        <button class="nav-item" id="nav-artist" onclick="switchScreen('artist')" style="display: none;"><span class="nav-icon">🎤</span><span>Артист</span></button>
+        <button class="nav-item" id="nav-admin" onclick="switchScreen('admin')" style="display: none;"><span class="nav-icon">🛡️</span><span>Админ</span></button>
     </nav>
 
     <script>
         const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
-        if (tg) {
-            tg.ready();
-            tg.expand();
-        }
+        if (tg) { tg.ready(); tg.expand(); }
 
         const telegramUser = tg && tg.initDataUnsafe && tg.initDataUnsafe.user ? tg.initDataUnsafe.user : null;
         const currentUserId = telegramUser ? String(telegramUser.id) : '6510148512';
-
         const ALLOWED_ARTIST_IDS = ['8910009301', '1443013111', '7249658063'];
 
         const FALLBACK_DATA = {
@@ -906,14 +598,7 @@
                 '1443013111': { nickname: 'KARRY', verified: true, tier_badge: 'Резидент Младшего Состава', docs_verified: true, docs_text: 'Документы Проверены', team_name: 'Katzy Music | Team', manager_name: 'Никита Антонович', manager_role: 'Генеральный Директор KATZY MUSIC', contracts_status: 'RUMEDIA' },
                 '7249658063': { nickname: 'MEELO', verified: true, tier_badge: 'Резидент Младшего Состава', docs_verified: true, docs_text: 'Документы Проверены', team_name: 'Katzy Music | Team', manager_name: 'Никита Антонович', manager_role: 'Генеральный Директор KATZY MUSIC', contracts_status: 'Отсутствуют' }
             },
-            balances: {
-                '6510148512': 4261,
-                '8910009301': 0,
-                '1443013111': 10000,
-                '7249658063': 0,
-                '7929397053': 42371,
-                '8974335043': -17261.18
-            },
+            balances: { '6510148512': 4261, '8910009301': 0, '1443013111': 10000, '7249658063': 0, '7929397053': 42371, '8974335043': -17261.18 },
             team: {
                 katzy_ceo: { name: 'Katzy', username: '@MoriartiInKatzy', status: 'Генеральный Директор KATZY MUSIC', verified: true, role: 'Генеральный Директор', avatar: 'katzyava.jpg', badges: ['🎖 CEO', '⚡️ Высшее Руководство'] },
                 lesha_team: { name: 'Алексей Мясников', username: '@lesha_myasnikov', status: 'Заместитель Генерального Директора KATZY MUSIC', verified: true, role: 'Заместитель Ген. Директора', avatar: 'leshaava.jpg', badges: ['🎖 CCO', '⚡️ Высшее Руководство', '🗣 Project Manager'] },
@@ -926,7 +611,7 @@
             }
         };
 
-        let appData = structuredClone ? structuredClone(FALLBACK_DATA) : JSON.parse(JSON.stringify(FALLBACK_DATA));
+        let appData = JSON.parse(JSON.stringify(FALLBACK_DATA));
         let cart = [];
 
         const FALLBACK_CHECK_SVG = `<svg viewBox="0 0 24 24" fill="#1d9bf0" style="width:100%;height:100%;display:block;"><path d="M22.5 12l-2.17-2.48.3-3.28-3.22-.74-1.69-2.85L12 3.84 8.78 2.45 7.09 5.3l-3.22.74.3 3.28L1.5 12l2.17 2.48-.3 3.28 3.22.74 1.69 2.85L12 20.16l3.22 1.39 1.69-2.85 3.22-.74-.3-3.28L22.5 12zm-12.1 3.7l-3.2-3.2 1.4-1.4 1.8 1.8 4.6-4.6 1.4 1.4-6 6z"/></svg>`;
@@ -953,7 +638,6 @@
 
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
-
             document.getElementById(`screen-${screenName}`).classList.add('active');
             const navEl = document.getElementById(`nav-${screenName}`);
             if (navEl) navEl.classList.add('active');
@@ -977,14 +661,17 @@
             if (isArtistUser(currentUserId)) renderArtistCabinet(currentUserId);
         }
 
-        // Сначала рисуем резерв, чтобы экран никогда не был пустым
         renderAll();
 
-        // Затем пытаемся загрузить свежий balances.json
         fetch('balances.json?t=' + Date.now(), { cache: 'no-store' })
-            .then(response => {
+            .then(async response => {
                 if (!response.ok) throw new Error('HTTP ' + response.status);
-                return response.json();
+                const text = await response.text();
+                try {
+                    return JSON.parse(text);
+                } catch (e) {
+                    throw new Error('JSON parse error');
+                }
             })
             .then(data => {
                 appData = {
@@ -996,22 +683,16 @@
                 };
                 renderAll();
             })
-            .catch(err => {
-                console.error('balances.json fallback:', err);
-                showSyncBanner('Не удалось загрузить balances.json — показаны локальные данные. Проверьте синтаксис файла на GitHub.');
+            .catch(() => {
+                showSyncBanner('Используются резервные данные (balances.json недоступен или ждёт публикации).');
                 renderAll();
             });
 
         function renderArtistCabinet(userId) {
             const artist = (appData.artists && appData.artists[userId]) || {
-                nickname: 'Артист',
-                verified: true,
-                tier_badge: 'Резидент Младшего Состава',
-                docs_verified: true,
-                docs_text: 'Документы Проверены',
-                team_name: 'Katzy Music | Team',
-                manager_name: 'Никита Антонович',
-                manager_role: 'Генеральный Директор KATZY MUSIC',
+                nickname: 'Артист', verified: true, tier_badge: 'Резидент Младшего Состава',
+                docs_verified: true, docs_text: 'Документы Проверены', team_name: 'Katzy Music | Team',
+                manager_name: 'Никита Антонович', manager_role: 'Генеральный Директор KATZY MUSIC',
                 contracts_status: 'Отсутствуют'
             };
 
@@ -1027,17 +708,13 @@
 
             const rawBalance = appData.balances && appData.balances[userId] !== undefined ? Number(appData.balances[userId]) : 0;
             const hasDebt = !isNaN(rawBalance) && rawBalance < 0;
-
             const finesEl = document.getElementById('artist-fines-status');
             const debtAmountEl = document.getElementById('artist-debt-amount');
 
             if (hasDebt) {
                 finesEl.innerText = 'Есть';
                 finesEl.className = 'tile-value-center status-tag-alert';
-                const formattedDebt = Math.abs(rawBalance).toLocaleString('ru-RU', {
-                    minimumFractionDigits: rawBalance % 1 !== 0 ? 2 : 0,
-                    maximumFractionDigits: 2
-                });
+                const formattedDebt = Math.abs(rawBalance).toLocaleString('ru-RU', { minimumFractionDigits: rawBalance % 1 !== 0 ? 2 : 0, maximumFractionDigits: 2 });
                 debtAmountEl.innerText = `-${formattedDebt} ₽`;
                 debtAmountEl.style.display = 'block';
             } else {
@@ -1060,12 +737,7 @@
             const myName = telegramUser ? `${telegramUser.first_name || ''} ${telegramUser.last_name || ''}`.trim() || 'KATZY' : 'KATZY';
             const myTag = telegramUser && telegramUser.username ? `@${telegramUser.username}` : '@Katzy_Official';
 
-            if (telegramUser && telegramUser.photo_url) {
-                document.getElementById('user-avatar').src = telegramUser.photo_url;
-            } else {
-                document.getElementById('user-avatar').src = `https://picsum.photos/seed/${userId}/200`;
-            }
-
+            document.getElementById('user-avatar').src = (telegramUser && telegramUser.photo_url) ? telegramUser.photo_url : `https://picsum.photos/seed/${userId}/200`;
             document.getElementById('user-name').innerText = myName;
             document.getElementById('user-tag').innerText = myTag;
             document.getElementById('user-status').innerText = isArtistUser(userId) ? 'Артист KATZY MUSIC' : 'Пользователь';
@@ -1075,10 +747,7 @@
             const balanceEl = document.getElementById('user-balance');
             const balanceContainer = document.getElementById('balance-container');
 
-            balanceEl.innerText = Number(rawBalance).toLocaleString('ru-RU', {
-                minimumFractionDigits: rawBalance % 1 !== 0 ? 2 : 0,
-                maximumFractionDigits: 2
-            });
+            balanceEl.innerText = Number(rawBalance).toLocaleString('ru-RU', { minimumFractionDigits: rawBalance % 1 !== 0 ? 2 : 0, maximumFractionDigits: 2 });
             balanceContainer.style.color = rawBalance < 0 ? '#ff453a' : '#ffffff';
         }
 
@@ -1090,7 +759,6 @@
                 const card = document.createElement('div');
                 card.className = 'team-card';
                 card.onclick = () => renderMemberDetail(member);
-
                 card.innerHTML = `
                     <img class="team-avatar" src="${member.avatar}" alt="Avatar" onerror="this.src='https://picsum.photos/seed/${id}/100'">
                     <div class="team-info">
@@ -1108,18 +776,10 @@
         function renderMemberDetail(member) {
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById('screen-member-detail').classList.add('active');
-
-            const container = document.getElementById('member-detail-content');
             const badgesHtml = (member.badges || []).map(b => `<div class="badge-chip">${b}</div>`).join('');
-
-            container.innerHTML = `
-                <div class="avatar-wrapper">
-                    <img class="avatar-img" src="${member.avatar}" alt="Avatar" onerror="this.src='https://picsum.photos/200'">
-                </div>
-                <div class="user-name-row">
-                    <div class="user-name">${member.name}</div>
-                    ${member.verified ? '<img src="badge.png" class="custom-verified-badge" onerror="this.style.display=\'none\'">' : ''}
-                </div>
+            document.getElementById('member-detail-content').innerHTML = `
+                <div class="avatar-wrapper"><img class="avatar-img" src="${member.avatar}" alt="Avatar" onerror="this.src='https://picsum.photos/200'"></div>
+                <div class="user-name-row"><div class="user-name">${member.name}</div>${member.verified ? '<img src="badge.png" class="custom-verified-badge" onerror="this.style.display=\'none\'">' : ''}</div>
                 <div class="user-tag">${member.username}</div>
                 <div class="user-status">${member.status}</div>
                 <div style="font-size: 15px; font-weight: 600; margin-bottom: 12px; color: var(--hint-color);">Достижения и награды</div>
@@ -1130,7 +790,6 @@
         function initAdminPanel() {
             const selectEl = document.getElementById('admin-select-member');
             selectEl.innerHTML = '';
-
             for (const [key, member] of Object.entries(appData.team || {})) {
                 const option = document.createElement('option');
                 option.value = key;
@@ -1141,10 +800,8 @@
         }
 
         function adminLoadMemberData() {
-            const key = document.getElementById('admin-select-member').value;
-            const member = appData.team[key];
+            const member = appData.team[document.getElementById('admin-select-member').value];
             if (!member) return;
-
             document.getElementById('admin-member-name').value = member.name || '';
             document.getElementById('admin-member-status').value = member.status || '';
             document.getElementById('admin-member-role').value = member.role || '';
@@ -1155,15 +812,9 @@
         function adminUpdateBalance() {
             const targetId = document.getElementById('admin-target-id').value.trim();
             const amount = parseFloat(document.getElementById('admin-target-amount').value);
-
-            if (!targetId || isNaN(amount)) {
-                alert('Введите корректный ID и сумму!');
-                return;
-            }
-
+            if (!targetId || isNaN(amount)) return alert('Введите корректный ID и сумму!');
             appData.balances[targetId] = (Number(appData.balances[targetId]) || 0) + amount;
-            alert(`Баланс ${targetId} изменён на ${amount} ₽. Текущий: ${appData.balances[targetId]} ₽.\nОбновите balances.json на GitHub для постоянного сохранения.`);
-
+            alert(`Баланс ${targetId} изменён на ${amount} ₽. Текущий: ${appData.balances[targetId]} ₽.`);
             if (targetId === currentUserId) {
                 renderMyWallet(currentUserId);
                 if (isArtistUser(currentUserId)) renderArtistCabinet(currentUserId);
@@ -1173,43 +824,30 @@
         function adminSaveMember() {
             const key = document.getElementById('admin-select-member').value;
             if (!appData.team[key]) return;
-
             appData.team[key].name = document.getElementById('admin-member-name').value;
             appData.team[key].status = document.getElementById('admin-member-status').value;
             appData.team[key].role = document.getElementById('admin-member-role').value;
             appData.team[key].avatar = document.getElementById('admin-member-avatar').value;
-            appData.team[key].badges = document.getElementById('admin-member-badges').value
-                .split(',').map(b => b.trim()).filter(Boolean);
-
-            alert(`Данные сотрудника ${appData.team[key].name} обновлены в памяти.`);
+            appData.team[key].badges = document.getElementById('admin-member-badges').value.split(',').map(b => b.trim()).filter(Boolean);
+            alert(`Данные сотрудника ${appData.team[key].name} обновлены.`);
             renderTeamList();
         }
 
-        function addToCart(title, price) {
-            cart.push({ title, price });
-            updateCartUI();
-        }
-
-        function removeFromCart(index) {
-            cart.splice(index, 1);
-            updateCartUI();
-        }
+        function addToCart(title, price) { cart.push({ title, price }); updateCartUI(); }
+        function removeFromCart(index) { cart.splice(index, 1); updateCartUI(); }
 
         function updateCartUI() {
             const container = document.getElementById('cart-items-container');
             const countEl = document.getElementById('cart-count');
             const totalEl = document.getElementById('cart-total-price');
-
             if (cart.length === 0) {
                 container.innerHTML = '<div style="color: var(--hint-color); font-size: 13px; text-align: center; padding: 10px;">Корзина пуста</div>';
                 countEl.innerText = '0 товаров';
                 totalEl.innerText = '0 ₽';
                 return;
             }
-
             countEl.innerText = `${cart.length} тов.`;
             const total = cart.reduce((sum, i) => sum + i.price, 0);
-
             container.innerHTML = cart.map((item, index) => `
                 <div class="cart-item">
                     <span>${item.title}</span>
@@ -1219,7 +857,6 @@
                     </div>
                 </div>
             `).join('');
-
             totalEl.innerText = total.toLocaleString('ru-RU') + ' ₽';
         }
 
@@ -1229,19 +866,14 @@
         }
 
         function checkoutCart() {
-            if (cart.length === 0) {
-                alert('Корзина пуста!');
-                return;
-            }
+            if (cart.length === 0) return alert('Корзина пуста!');
             const textList = cart.map(i => `• ${i.title} — ${i.price} ₽`).join('\n');
             const totalSum = cart.reduce((sum, i) => sum + i.price, 0);
-            const message = encodeURIComponent(`Привет! Хочу оформить заказ в KATZY MUSIC:\n\n${textList}\n\nСумма к оплате: ${totalSum} ₽\nМой ID: ${currentUserId}`);
-            openTgLink(`https://t.me/katzy_music?text=${message}`);
+            openTgLink(`https://t.me/katzy_music?text=${encodeURIComponent(`Привет! Хочу оформить заказ в KATZY MUSIC:\n\n${textList}\n\nСумма к оплате: ${totalSum} ₽\nМой ID: ${currentUserId}`)}`);
         }
 
         function requestAction(type) {
-            const text = encodeURIComponent(`Привет! Хочу ${type === 'Пополнить' ? 'пополнить счет' : 'вывести средства'} в KATZY MUSIC. Мой ID: ${currentUserId}`);
-            openTgLink(`https://t.me/katzy_music?text=${text}`);
+            openTgLink(`https://t.me/katzy_music?text=${encodeURIComponent(`Привет! Хочу ${type === 'Пополнить' ? 'пополнить счет' : 'вывести средства'} в KATZY MUSIC. Мой ID: ${currentUserId}`)}`);
         }
     </script>
 </body>
