@@ -15,7 +15,7 @@
       "team_name": "Katzy Music | Team",
       "manager_name": "Никита Антонович",
       "manager_role": "Генеральный Директор KATZY MUSIC",
-      "contracts_status": "RU MEDIA | #2371930"
+      "contracts_status": "Отсутствуют"
     },
     "1443013111": {
       "nickname": "KARRY",
@@ -71,7 +71,7 @@
       "name": "Александр Грин",
       "username": "@grin_finance",
       "status": "Финансовый Управляющий KATZY MUSIC",
-      "verified": false,
+      "verified": true,
       "role": "Финансовый Управляющий",
       "avatar": "grinava.jpg",
       "badges": ["🎖 CCO", "⚡️ Высшее Руководство", "👤 Юридический Отдел"]
@@ -80,7 +80,7 @@
       "name": "Владимир Ефимов",
       "username": "@efich_sponsor",
       "status": "Спонсор KATZY MUSIC",
-      "verified": false,
+      "verified": true,
       "role": "Спонсор",
       "avatar": "efichava.jpg",
       "badges": ["🎶 Музыкальный Критик", "💸 Спонсор"]
@@ -89,7 +89,7 @@
       "name": "Анна Шведцова",
       "username": "@anya_style",
       "status": "Стилист / Дизайнер KATZY MUSIC",
-      "verified": false,
+      "verified": true,
       "role": "Стилист / Дизайнер",
       "avatar": "anyaava.jpg",
       "badges": ["🪭 Мерч-Дизайнер", "👑 Иллюстратор"]
@@ -98,7 +98,7 @@
       "name": "Григорий Морозов",
       "username": "@grisha_cmo",
       "status": "Главный Маркетолог KATZY MUSIC",
-      "verified": false,
+      "verified": true,
       "role": "Главный Маркетолог",
       "avatar": "grishaava.jpg",
       "badges": ["🎖 CMO", "📈 Отделение маркетинга и продвижения"]
